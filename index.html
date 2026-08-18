@@ -1,0 +1,242 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vidhya University</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .navbar {
+      background-color: #0056b3;
+    }
+    .navbar-brand img {
+      height: 40px;
+      margin-right: 10px;
+    }
+    .hero-image {
+      margin-top: 20px;
+      border-radius: 15px;
+    }
+    .section-title {
+      text-align: center;
+      margin: 40px 0 20px;
+      color: #003060;
+    }
+    .img-thumb {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    footer {
+      background-color: #002040;
+      color: white;
+      padding: 30px 0;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Logo">
+      Vidhya University
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#departments">Departments</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Image -->
+<div class="container" id="home">
+  <div class="hero-image text-center">
+    <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc" class="img-fluid" alt="University Campus">
+  </div>
+</div>
+
+<!-- About Us -->
+<section class="container" id="about">
+  <h2 class="section-title">About Vidhya University</h2>
+  <div class="row g-4">
+    <div class="col-md-6">
+      <p>
+        Vidhya University is a premier institution committed to excellence in education, research, and innovation. Established with a vision to empower future leaders, our university provides a vibrant learning environment, modern infrastructure, and an inclusive culture that nurtures talent.
+        <br><br>
+        Our faculty members are experts in their fields and our diverse student community brings a global perspective to campus life. We offer programs in engineering, sciences, arts, and business.
+      </p>
+    </div>
+    <div class="col-md-6">
+      <img src="https://media.istockphoto.com/id/170036776/photo/rear-view-of-large-group-students-at-university-amphitheatre.jpg?s=612x612&w=0&k=20&c=DOSLeEzkH09vw-qW1eMFen1VlJPLAGC_Umf10q25hVQ=" class="img-thumb" alt="Classroom">
+    </div>
+    <div class="col-md-6">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZQQM-O_O7ut9zXi0A6cmvZoW35c06YSLClg&s" class="img-thumb" alt="Students">
+    </div>
+    <div class="col-md-6">
+      <img src="https://images.unsplash.com/photo-1550439062-609e1531270e" class="img-thumb" alt="Library">
+    </div>
+  </div>
+</section>
+
+<!-- Departments -->
+<section class="container mt-5" id="departments">
+  <h2 class="section-title">Departments</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqZM4YbKjal4zfChT38Jfg-y8Z_Tq8IrZYwA&s" class="img-thumb" alt="CSE Dept">
+      <h5 class="mt-2">Computer Science</h5>
+    </div>
+    <div class="col-md-4">
+      <img src="https://sru.edu.in/assets/schools/engineering.png" class="img-thumb" alt="Engineering Dept">
+      <h5 class="mt-2">Engineering</h5>
+    </div>
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1603791440384-56cd371ee9a7" class="img-thumb" alt="Business Dept">
+      <h5 class="mt-2">Business & Management</h5>
+    </div>
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1575936123452-b67c3203c357" class="img-thumb" alt="Arts Dept">
+      <h5 class="mt-2">Arts & Humanities</h5>
+    </div>
+    <div class="col-md-4">
+      <img src="https://media.istockphoto.com/id/532394887/photo/medical-students-walking-through-corridor.jpg?s=612x612&w=0&k=20&c=OfgqmhMALUsNwHvTj9Tds56C7boSpb6Yt8ZwCuFIzIw=" class="img-thumb" alt="Medical Dept">
+      <h5 class="mt-2">Medical Sciences</h5>
+    </div>
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1573164574572-cb89e39749b4" class="img-thumb" alt="Law Dept">
+      <h5 class="mt-2">Law & Public Policy</h5>
+    </div>
+  </div>
+</section>
+<!-- Gallery Section -->
+<section class="container mt-5" id="gallery">
+  <h2 class="section-title">Campus Gallery</h2>
+  <div class="row g-3">
+    <div class="col-sm-4">
+      <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf" class="img-fluid rounded" alt="Gallery 1">
+    </div>
+    <div class="col-sm-4">
+      <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f" class="img-fluid rounded" alt="Gallery 2">
+    </div>
+    <div class="col-sm-4">
+      <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc" class="img-fluid rounded" alt="Gallery 3">
+    </div>
+  </div>
+</section>
+<!-- Campus Placement -->
+<section class="container mt-5" id="placements">
+  <h2 class="section-title">Campus Placements</h2>
+  <p class="text-center mb-4">
+    Our students are placed in top companies across the globe. Here are a few of our hiring partners:
+  </p>
+  <div class="row text-center g-4">
+    <div class="col-md-2"><img src="https://www.infosys.com/content/dam/infosys-web/en/global-resource/media-resources/images/blore-mc-hall-lrg.jpg" class="img-fluid" alt="Infosys"></div>
+    <div class="col-md-2"><img src="https://media.gettyimages.com/id/1236250763/photo/tata-consultancy-services-logo-displayed-on-a-phone-screen-and-a-laptop-keyboard-are-seen-in.jpg?s=612x612&w=gi&k=20&c=dsRGqKopaxG8uy8cjPUD4sho058Uv_EYZ7kZm3zjwtI=" class="img-fluid" alt="TCS"></div>
+    <div class="col-md-2"><img src="data:image/jpeg;base64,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" class="img-fluid" alt="Wipro"></div>
+    <div class="col-md-2"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIjYxzTO3wzwJwCM78D5HgQvQUpGDHqMSe0Q&s" class="img-fluid" alt="Capgemini"></div>
+    <div class="col-md-2"><img src="https://www.shutterstock.com/image-photo/plano-texas-usa-march-19-600nw-2144011393.jpg" class="img-fluid" alt="Cognizant"></div>
+    <div class="col-md-2"><img src="https://t4.ftcdn.net/jpg/04/80/77/11/360_F_480771170_HkrtPlI4bPRPPveeewpjSidUUb32dEUu.jpg" class="img-fluid" alt="Accenture"></div>
+  </div>
+</section>
+<!-- Map Section -->
+<section class="container mt-5" id="map">
+  <h2 class="section-title">Our Campus Location</h2>
+  <div class="ratio ratio-16x9">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.5347343459285!2d77.5946!3d12.9716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670f174a7e3%3A0x2f3884a4b13a8c6c!2sUniversity%20Campus!5e0!3m2!1sen!2sin!4v1616509812820"
+      width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="container mt-5" id="contact">
+  <h2 class="section-title">Contact Us</h2>
+  <p class="text-center">
+    <strong>Email:</strong> contact@vidhyauniversity.edu<br>
+    <strong>Phone:</strong> +91 98765 43210<br>
+    <strong>Address:</strong> Knowledge Road, Education City, India
+  </p>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2025 Vidhya University. All rights reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Login - Vidhya University</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(to right, #0056b3, #002040);
+      color: #fff;
+    }
+    .login-container {
+      margin-top: 100px;
+    }
+    .card {
+      border-radius: 20px;
+    }
+    .form-control {
+      border-radius: 10px;
+    }
+    .btn-primary {
+      border-radius: 10px;
+      background-color: #0066cc;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container login-container">
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <div class="card p-4 shadow">
+        <h3 class="text-center text-dark">Student Login</h3>
+        <form>
+          <div class="mb-3">
+            <label class="form-label text-dark">Email</label>
+            <input type="email" class="form-control" placeholder="student@vidhya.edu">
+          </div>
+          <div class="mb-3">
+            <label class="form-label text-dark">Password</label>
+            <input type="password" class="form-control" placeholder="••••••••">
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="remember">
+            <label class="form-check-label text-dark" for="remember">Remember me</label>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">Login</button>
+          <p class="text-center mt-3"><a href="#" class="text-primary">Forgot password?</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
